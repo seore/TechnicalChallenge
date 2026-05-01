@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="Test">
+    <resource name="FSharpSignatureData.Test" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.Test" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.Test" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.Test" action="remove"></resource>
+    <resource name="FSharpOptimizationData.Test" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.Test" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.Test" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.Test" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.Test" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.Test" action="remove"></resource>
+  </assembly>
+</linker>

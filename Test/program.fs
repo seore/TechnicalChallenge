@@ -2,14 +2,14 @@ open SqlBuilder.Types
 open SqlBuilder.Query
 open SqlBuilder.Renderer
 
-let example1 =
+let test1 =
     from "Events"
     |> innerJoin "Events" "Id" "EventAttendee" "EventId"
     |> innerJoin "EventAttendee" "AttendeeId" "Attendee" "Id"
     |> where (Or(Eq("Attendee", "Name", "bob"), Eq("Events", "Important", 1)))
     |> build
 
-let example2 =
+let test2 =
     fromAs "Customers" "c"
     |> selectAs "Customers" "FirstName" "First"
     |> selectAs "Customers" "LastName"  "Last"
@@ -17,7 +17,7 @@ let example2 =
     |> where (Gt("Customers", "Age", 18))
     |> build
 
-let example3 =
+let test3 =
     from "Orders"
     |> select "Orders" "OrderId"
     |> select "Orders" "Total"
@@ -25,15 +25,15 @@ let example3 =
     |> where (And(Eq("Orders", "Status", "Pending"), Gt("Orders", "Total", 100)))
     |> build
 
-let example4 =
+let test4 =
     from "Products"
     |> innerJoin "Products" "CategoryId" "Categories" "Id"
     |> build
 
 [<EntryPoint>]
 let main _ =
-    printfn "=== Example 1 ===\n%s\n" example1
-    printfn "=== Example 2 ===\n%s\n" example2
-    printfn "=== Example 3 ===\n%s\n" example3
-    printfn "=== Example 4 ===\n%s\n" example4
+    printfn "=== Test 1 ===\n%s\n" test1
+    printfn "=== Test 2 ===\n%s\n" test2
+    printfn "=== Test 3 ===\n%s\n" test3
+    printfn "=== Test 4 ===\n%s\n" test4
     0

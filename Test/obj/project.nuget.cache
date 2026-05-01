@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "3bgCTs0Ef54=",
+  "success": true,
+  "projectFilePath": "/Users/seore/Documents/GitHub/TechnicalChallenge/Test/Test.fsproj",
+  "expectedPackageFiles": [
+    "/Users/seore/.nuget/packages/fsharp.core/10.1.203/fsharp.core.10.1.203.nupkg.sha512"
+  ],
+  "logs": []
+}
